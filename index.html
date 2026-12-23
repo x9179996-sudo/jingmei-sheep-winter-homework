@@ -587,6 +587,45 @@
     #parent-tools { padding-left:4px; padding-right:4px; }
   }
 </style>
+<style id="round-44">
+/* 第二版：保留原稿的四欄與手機橫列，加上大插圖、大打勾圈、四項一組的底色。只有 CSS，不加新元素 */
+@media screen {
+  #tasks-grid { gap: 16px !important; }
+  #tasks-grid .task-card { --g: #fff0c2; background: var(--g) !important; padding: 0 0 18px !important; gap: 0 !important; border-radius: 14px !important; overflow: hidden !important; }
+  #tasks-grid .task-card:nth-child(n+5) { --g: #dceffa; }
+  #tasks-grid .task-card:nth-child(n+9) { --g: #ffe2d8; }
+  #tasks-grid .task-card:nth-child(n+13) { --g: #e8e2f7; }
+  #tasks-grid .task-sheep-wrap { width: 100% !important; height: 190px !important; margin: 0 0 12px !important; padding: 32px 44px 6px 0 !important; box-sizing: border-box !important; background: #fff !important; }
+  #tasks-grid .task-card > span.absolute { z-index: 3; top: 12px !important; left: 14px !important; font-size: 22px !important; font-weight: 700 !important; color: #1f3a2b !important; }
+  #tasks-grid .check-btn { top: 14px !important; right: 14px !important; width: 56px !important; height: 56px !important; border: 3px solid #1f3a2b !important; font-size: 32px !important; }
+  #tasks-grid .check-btn[aria-pressed="true"] { background: #b3261e !important; border-color: #b3261e !important; box-shadow: 0 0 0 3px #fff, 0 0 0 6px #b3261e !important; transform: rotate(-8deg); }
+  #tasks-grid .check-btn[aria-pressed="true"]:focus-visible { outline-offset: 7px !important; }
+  #tasks-grid .task-card:has([aria-pressed="true"]) { background: var(--g) !important; }
+  #tasks-grid .task-title-el { width: 100% !important; box-sizing: border-box; padding: 0 16px !important; font-size: 26px !important; line-height: 1.6 !important; }
+  #tasks-grid .task-brief-el { width: 100% !important; box-sizing: border-box; padding: 0 16px !important; font-size: 19px !important; line-height: 1.75 !important; color: #1f3a2b !important; }
+  #tasks-grid .task-cat-el { padding: 6px 16px 0 !important; font-size: 18px !important; color: #3a5545 !important; }
+}
+@media screen and (min-width: 1000px) {
+  .hero-art > svg { width: 330px !important; height: auto !important; display: block; margin-left: auto; }
+  .hero-cut { left: -10px !important; bottom: 24px !important; }
+}
+@media screen and (max-width: 767px) {
+  #homework-container header #student-bar { flex-direction: row !important; flex-wrap: nowrap !important; gap: 10px !important; }
+  #homework-container #input-class { width: 84px !important; min-width: 0 !important; }
+  #homework-container #input-seat { width: 52px !important; min-width: 0 !important; }
+  #homework-container #input-class, #homework-container #input-seat { padding: 0 4px !important; }
+  #tasks-grid { gap: 12px !important; }
+  #tasks-grid .check-btn { justify-self: center !important; }
+  #tasks-grid .task-card { grid-template-columns: 100px minmax(0, 1fr) 68px !important; column-gap: 0 !important; padding: 0 4px 0 0 !important; min-height: 136px; align-content: center; }
+  #tasks-grid .task-sheep-wrap { width: 100px !important; height: 100% !important; min-height: 136px; margin: 0 !important; padding: 8px 4px !important; align-self: stretch !important; }
+  #tasks-grid .task-title-el { padding: 8px 0 0 12px !important; font-size: 22px !important; }
+  #tasks-grid .task-brief-el { padding: 0 4px 0 12px !important; font-size: 18px !important; line-height: 1.7 !important; }
+  #tasks-grid .task-cat-el { padding: 0 4px 8px 12px !important; font-size: 17px !important; }
+}
+@media screen and (max-width: 374px) {
+  #homework-container header #student-bar { flex-wrap: wrap !important; }
+}
+</style>
 </head>
 <body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-3 sm:p-6">
 
